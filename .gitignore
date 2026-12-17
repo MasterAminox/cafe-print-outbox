@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.db
+*.sqlite*
+.env*
+*.pem
+*.key
+*.apk
+*.exe
+*.zip
+
+build/
+dist/
+*.egg-info/
+*.whl

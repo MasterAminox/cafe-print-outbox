@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cafe-print-outbox"
+version = "0.1.0rc2"
+description = "SQLite queue for receipt and kitchen printing with operator review after uncertain delivery"
+requires-python = ">=3.8"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/MasterAminox/cafe-print-outbox"
+Issues = "https://github.com/MasterAminox/cafe-print-outbox/issues"
+
+[tool.setuptools]
+py-modules = ["cafe_print_outbox"]
